@@ -95,6 +95,11 @@ spec:
             - name: "Arendal"
               orgno: "940380014"
           separator: "/"
+  startup:
+    path: /actuator/live
+    initialDelay: 25
+    periodSeconds: 5
+    failureThreshold: 8
   liveness:
     path: /actuator/live
     initialDelay: 1

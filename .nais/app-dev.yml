@@ -103,6 +103,11 @@ spec:
               orgno: "974652382"
             - name: "MARITIM PENSJONSKASSE"
               orgno: "940415683"
+  startup:
+    path: /actuator/live
+    initialDelay: 25
+    periodSeconds: 5
+    failureThreshold: 8
   liveness:
     path: /actuator/live
     initialDelay: 1
